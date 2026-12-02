@@ -1,18 +1,18 @@
 <h1 align="center">Hi 👋, I'm Ashwin Panwar</h1>
 
 <h3 align="center">
-AI Engineer Intern | Full Stack Developer | 3D Web Developer
+AI &amp; Full-Stack Engineer | RAG, Agents &amp; Production LLM Systems
 </h3>
 
 <p align="center">
+  <a href="https://ashwin-panwar.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-ashwin--panwar.vercel.app-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/ashwin-panwar-a3b812282/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ashwinpanwar20614@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/AshwinPanwar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="mailto:ashwinpanwar.ap27@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ashwinpanwar.ap27%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -20,211 +20,49 @@ AI Engineer Intern | Full Stack Developer | 3D Web Developer
 
 # 👨‍💻 About Me
 
-🎓 B.Tech Graduate in **Computer Science Engineering (AI & ML)**
-
-🤖 AI Engineer Intern at **Cloud Science Labs**
-
-💻 Former Full Stack Developer Intern at **Kalvig Technologies**
-
-🌍 Interested in building **AI-powered applications, modern full-stack systems, and immersive 3D web experiences**.
-
-🚀 Currently learning and exploring:
-
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain
-- Vector Databases
-- AI Agents
-
-💬 Ask me about:
-
-- Python
-- JavaScript
-- TypeScript
-- React.js
-- Node.js
-- Express.js
-- Three.js
-- MERN Stack
-- Firebase
-- REST APIs
-
-📫 Reach me at:
-
-**ashwinpanwar20614@gmail.com**
+- 🎓 B.Tech in **Computer Science & Engineering (AI & ML)** — MIET (`8.0 / 10` CGPA) • India
+- 🤖 **AI Engineer Intern** at **Cloud Science Labs**
+  - **AI Onboarding & Training Agent (Production):** Built with OpenAI Embeddings, PostgreSQL `pgvector`, Anthropic Claude, and strict input/output guardrails — serving **36 chat users across 50 sessions**, **55 training enrollments**, and **702 user queries** at **2.80s median latency**.
+  - **AI Project Management Agent:** Node.js 24 + TypeScript Fastify service powered by `@openai/agents`, connected to a **28-tool Python Odoo 17 JSON-RPC 2.0 MCP server** with `Confirm/Cancel` write gating, Google Workspace tools, **5 `pg-boss` schedulers**, and **50+ Drizzle PostgreSQL tables**.
+- 💻 Former **Full Stack Developer Intern** at **Kalvig Technologies** — delivered React/TypeScript features and an interactive **Three.js 3D configurator** as a creative WebGL differentiator.
 
 ---
 
 # 🚀 Tech Stack
 
-## 💻 Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,express,flask,react,nextjs,tailwind,threejs,postgres,mongodb,firebase,git,github,vercel" alt="Tech Stack" />
 </p>
 
-- Python
-- JavaScript (ES6+)
-- TypeScript
-- HTML5
-- CSS3
+- **AI & Agents:** Anthropic Claude, OpenAI APIs (`@openai/agents`), Google Gemini, RAG, `pgvector`, MCP, Input/Output Guardrails, Evals
+- **Backend & Data:** Node.js 24, Fastify, Express.js, Flask, PostgreSQL (`pgvector`), Drizzle ORM, `pg-boss`, MongoDB Atlas, MySQL, Firebase
+- **Frontend & 3D Web:** React, Next.js (App Router), TypeScript, Tailwind CSS, Three.js, WebGL, React Three Fiber
 
 ---
 
-## 🎨 Frontend Development
+# 🛠️ Featured Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,threejs,tailwind,vite" alt="Frontend Technologies" />
-</p>
-
-- React.js
-- React Three Fiber
-- Three.js
-- Tailwind CSS
-- Vite
-
----
-
-## ⚙️ Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies" />
-</p>
-
-- Node.js
-- Express.js
-- REST APIs
+- **KnowledgeVault — Backend REST API** (`Node.js • Express • MongoDB • JWT • Swagger`)
+  - Secure notes & knowledge API with JWT auth, search/category filtering, `skip`/`limit` offset pagination, soft-delete recovery, and interactive Swagger docs.
+  - 🔗 [Repository](https://github.com/AshwinPanwar/knowledgevault-backend) • 🌐 [Live API](https://knowledgevault-backend-t4ts.onrender.com/api-docs)
+- **Phish-Detector — AI Phishing Analysis** (`Python • Flask • Google Gemini API`)
+  - Combines deterministic URL inspection with Google Gemini threat classification and a clean risk report UI.
+  - 🔗 [Repository](https://github.com/AshwinPanwar/Detector) • 🌐 [Live Demo](https://phish-detector-z5jm.onrender.com)
+- **Lunar Research Outpost — Interactive 3D Simulation** (`Three.js • TypeScript • WebGL • GLTF`)
+  - Real-time 3D lunar environment with terrain avatar navigation, raycasting, collision detection, and LOD optimization.
+  - 🔗 [Repository](https://github.com/AshwinPanwar/lunar_research_outpost) • 🌐 [Live Demo](https://lunar-research-outpost.vercel.app/)
 
 ---
 
-## 🗄️ Databases
+# 🏆 Verified Certifications
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,firebase" alt="Databases" />
-</p>
-
-- MongoDB
-- Firebase Firestore
+- **AI & Agent Engineering:** OpenAI (*Design and Build Agentic Systems*) • Anthropic (*Building with the Claude API*, *MCP: Advanced Topics*, *Intro to MCP*, *Intro to Evals*, *AI Capabilities & Limitations*)
+- **Cloud & Security:** AWS Solutions Architecture Job Simulation (Forage) • Cisco (*CyberOps Associate*, *Introduction to Cybersecurity*)
+- **Databases & Data:** MongoDB (*Getting Started with MongoDB Atlas*, *Introduction to MongoDB*, *MongoDB Basics for Students*) • HackerRank (*MySQL Basic*)
 
 ---
 
-## 🛠️ Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,blender,vercel" alt="Tools and Platforms" />
-</p>
-
-- Git
-- GitHub
-- VS Code
-- Postman
-- Blender
-- Vercel
-
----
-
-# 🤖 Currently Learning
-
-I'm currently expanding my knowledge in AI Engineering and Generative AI technologies:
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain
-- Vector Databases
-- AI Agents
-- Prompt Engineering
-- Generative AI
-
----
-
-# 🚀 Featured Projects
-
-## 🌕 Lunar Research Outpost
-
-An interactive real-time 3D environment built using **Three.js and TypeScript**.
-
-### ✨ Features
-
-- Character Controller
-- Raycasting
-- Terrain Alignment
-- Dynamic Lighting
-- Level of Detail (LOD)
-- Interactive Objects
-- Real-time 3D Rendering
-
-### 🛠️ Tech Stack
-
-**Three.js • TypeScript • WebGL • React**
-
-🔗 [View Repository](https://github.com/AshwinPanwar/lunar_research_outpost)
-
-🌐 [Live Demo](https://lunar-research-outpost.vercel.app/)
-
----
-
-## 📚 Personal Knowledge Base
-
-A full-stack personal knowledge management application designed for organizing, searching, and managing information.
-
-### 🛠️ Tech Stack
-
-**React • Node.js • Express.js • MongoDB**
-
----
-
-## 🍽️ AI Restaurant Finder
-
-An AI-powered restaurant recommendation application designed to help users discover restaurants based on their preferences.
-
-### 🛠️ Tech Stack
-
-**React • Node.js • Express.js • AI APIs**
-
----
-
-## ✅ ToDo Flow
-
-A modern task management application with authentication and cloud-based data storage.
-
-### ✨ Features
-
-- User Authentication
-- CRUD Operations
-- Task Management
-- Responsive UI
-- Firebase Integration
-
-### 🛠️ Tech Stack
-
-**React • Firebase • Tailwind CSS**
-
----
-
-# 🏆 Certifications
-
-- Cisco — Introduction to Cybersecurity
-- National Cyber Crime Training Certificate (MHA)
-- HackerRank — SQL (Basic)
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=AshwinPanwar&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Ashwin Panwar's GitHub Stats"
-  />
-  
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshwinPanwar&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Ashwin Panwar's Most Used Languages"
-  />
-</p>
+# 📊 GitHub Streak
 
 <p align="center">
   <img
@@ -235,45 +73,6 @@ A modern task management application with authentication and cloud-based data st
 
 ---
 
-# 📈 GitHub Activity Graph
-
 <p align="center">
-  <a href="https://github.com/AshwinPanwar">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=AshwinPanwar&theme=tokyo-night"
-      alt="Ashwin Panwar's GitHub Activity Graph"
-    />
-  </a>
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-  <a href="https://www.linkedin.com/in/ashwin-panwar-a3b812282/">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-
-  <a href="mailto:ashwinpanwar20614@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
-  </a>
-
-  <a href="https://github.com/AshwinPanwar">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-
-</p>
-
----
-
-# 💡 Quote
-
-> "Code. Create. Learn. Repeat."
-
----
-
-<p align="center">
-⭐ Thanks for visiting my profile! If you like my work, consider giving a ⭐ to my repositories.
+  Portfolio: <a href="https://ashwin-panwar.vercel.app"><strong>ashwin-panwar.vercel.app</strong></a>
 </p>
